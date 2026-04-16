@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "gap-filler"
+version = "0.2.0"
+description = "Modular toolkit for detecting, simulating, and filling gaps in time series data"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+
+keywords = ["time-series", "missing-data", "imputation", "gap-filling", "interpolation"]
+
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+full = [
+    "statsmodels>=0.14",
+    "scipy>=1.11",
+]
+dev = [
+    "statsmodels>=0.14",
+    "scipy>=1.11",
+    "pytest>=7.0",
+    "pytest-cov",
+]
+
+[project.scripts]
+gap-filler = "main:main"
+
+[project.urls]
+Homepage = "https://github.com/fizmr/gap_filler"
+Issues   = "https://github.com/fizmr/gap_filler/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["gap_filler*"]

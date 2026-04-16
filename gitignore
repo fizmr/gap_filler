@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project — generated output files
+output/
+outputs/
+sonuclar/
+cikti/
+filled_*.csv
+mae_bars.png
+gap_plot_*.png
+
+# Project — sample/test data (büyük CSV'ler)
+art_*.csv
+*_gapped.csv
+gap_log_*.json

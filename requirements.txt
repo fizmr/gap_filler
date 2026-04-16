@@ -1,0 +1,9 @@
+# gap_filler — zorunlu bağımlılıklar
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+
+# gap_filler — isteğe bağlı (selector.py için)
+# Yüklenmezse selector graceful degrade yapar
+statsmodels>=0.14      # ADF, KPSS, ACF, STL testleri
+scipy>=1.11            # periyodogram, Mann-Kendall için stats.norm
