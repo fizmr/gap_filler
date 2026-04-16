@@ -17,6 +17,9 @@ A modular Python toolkit for detecting, simulating, and filling gaps in time ser
 - **Backtesting** — inject artificial gaps, fill them, measure MAE / RMSE / MAPE
 - **Interactive visualizer** — gallery view with ◀ ▶ navigation across all gaps
 
+### Test Data
+**[Numenta NAB](https://github.com/numenta/NAB/tree/master/data/artificialWithAnomaly)**
+
 ### Installation
 
 ```bash
@@ -161,6 +164,9 @@ Zaman serisi verilerindeki boşlukları tespit etmek, simüle etmek ve doldurmak
 - **Akıllı yöntem seçici** — ADF, KPSS, ACF, STL testleriyle otomatik yöntem önerir
 - **Backtesting** — yapay boşluk aç, doldur, MAE / RMSE / MAPE ölç
 - **İnteraktif görselleştirici** — ◀ ▶ butonlarıyla tüm boşluklar arasında galeri gezintisi
+
+### Test Verisi
+**[Numenta NAB](https://github.com/numenta/NAB/tree/master/data/artificialWithAnomaly)**
 
 ### Kurulum
 
