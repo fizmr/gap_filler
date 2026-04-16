@@ -15,7 +15,7 @@ A modular Python toolkit for detecting, simulating, and filling gaps in time ser
 - **Realistic gap simulation** — MCAR / MAR / MNAR mechanisms via `gap_creator.py`
 - **Smart method selector** — automatically chooses the best methods using ADF, KPSS, ACF, STL tests
 - **Backtesting** — inject artificial gaps, fill them, measure MAE / RMSE / MAPE
-- **Interactive visualizer** — gallery view with ◀ ▶ navigation across all gaps
+- **Interactive visualizer** — Examine how the methods work.
 
 ### Test Data
 **[Numenta NAB](https://github.com/numenta/NAB/tree/master/data/artificialWithAnomaly)**
@@ -163,7 +163,7 @@ Zaman serisi verilerindeki boşlukları tespit etmek, simüle etmek ve doldurmak
 - **Gerçekçi boşluk simülasyonu** — `gap_creator.py` ile MCAR / MAR / MNAR mekanizmaları
 - **Akıllı yöntem seçici** — ADF, KPSS, ACF, STL testleriyle otomatik yöntem önerir
 - **Backtesting** — yapay boşluk aç, doldur, MAE / RMSE / MAPE ölç
-- **İnteraktif görselleştirici** — ◀ ▶ butonlarıyla tüm boşluklar arasında galeri gezintisi
+- **İnteraktif görselleştirici** — Yöntemlerin nasıl çalıştığını inceleyin
 
 ### Test Verisi
 **[Numenta NAB](https://github.com/numenta/NAB/tree/master/data/artificialWithAnomaly)**
